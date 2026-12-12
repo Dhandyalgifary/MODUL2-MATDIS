@@ -13,7 +13,7 @@
 
 | No. | Bilangan | Ganjil/Genap | Bilangan Prima | Heksadesimal |
 |---:|---:|---|---|---|
-| 1 | 260306017 | Ganjil | Tidak | F86DDE1 |
+| 1 | 260306017 | Ganjil | Tidak | F83F461 |
 | 2 | 3 | Ganjil | Ya | 3 |
 | 3 | 11 | Ganjil | Ya | B |
 | 4 | 2026 | Genap | Tidak | 7EA |
